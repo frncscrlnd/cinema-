@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+h1{
+    margin: 10px;
+}
+.container{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+.biglietto{
+    padding: 10px;
+    border: 1px solid black;
+    font-family: 'Courier New', Courier, monospace;
+}
+.bottoni{
+    display: flex;
+    flex-direction: column;
+}

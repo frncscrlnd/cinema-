@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    margin-top: 10px;
+}
+body{
+    margin: 0px 20px 0px 20px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+button{
+    margin-top: 20px;
+}
+.bottoni{
+    display: flex;
+    align-items: center;
+}

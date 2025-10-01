@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+h1{
+    margin-top: 10px;
+}
+ul{
+    list-style-type: none;
+}
+nav{
+    display: flex;
+    align-items:baseline;
+}
+a{
+    font-weight: bold;
+    color: green;
+    text-decoration: none;
+    font-size: 35px;
+}
+a:hover{
+    color: lightgreen;
+}
+td img {
+    height: 150px;
+}
+.bottoni{
+    display: flex;
+    align-items: center;
+}
+button{
+    margin: 5px;
+}
+.bottoni-verticali{
+    display: flex;
+    flex-direction: column;
+    height: 160px; /*per qualche motivo con height: 100% non andava*/
+    justify-content: space-evenly;
+}
